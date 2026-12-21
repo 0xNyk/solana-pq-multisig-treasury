@@ -1,0 +1,56 @@
+[
+  {
+    "operation": "InitializeTreasury",
+    "quorum": "2-of-3",
+    "sigs_in_tx": 0,
+    "compute_units": 3175,
+    "ix_bytes": 187,
+    "legacy_wire_bytes": 424,
+    "fits_legacy_1232b": true
+  },
+  {
+    "operation": "CreateProposal",
+    "quorum": "2-of-3",
+    "sigs_in_tx": 0,
+    "compute_units": 3524,
+    "ix_bytes": 81,
+    "legacy_wire_bytes": 350,
+    "fits_legacy_1232b": true
+  },
+  {
+    "operation": "ApproveProposal (atomic 2-of-3)",
+    "quorum": "2-of-3",
+    "sigs_in_tx": 2,
+    "compute_units": 99560,
+    "ix_bytes": 1318,
+    "legacy_wire_bytes": 1555,
+    "fits_legacy_1232b": false
+  },
+  {
+    "operation": "ExecuteProposal",
+    "quorum": "2-of-3",
+    "sigs_in_tx": 0,
+    "compute_units": 1001,
+    "ix_bytes": 1,
+    "legacy_wire_bytes": 270,
+    "fits_legacy_1232b": true
+  },
+  {
+    "operation": "ApproveProposal (atomic 3-of-5)",
+    "quorum": "3-of-5",
+    "sigs_in_tx": 3,
+    "compute_units": 164143,
+    "ix_bytes": 1976,
+    "legacy_wire_bytes": 2213,
+    "fits_legacy_1232b": false
+  },
+  {
+    "operation": "ApproveProposal (legacy 1-sig)",
+    "quorum": "3-of-5",
+    "sigs_in_tx": 1,
+    "compute_units": 55480,
+    "ix_bytes": 660,
+    "legacy_wire_bytes": 897,
+    "fits_legacy_1232b": true
+  }
+]

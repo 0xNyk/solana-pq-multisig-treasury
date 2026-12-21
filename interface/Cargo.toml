@@ -1,0 +1,9 @@
+[package]
+name = "solana-pq-multisig-treasury-interface"
+edition.workspace = true
+license.workspace = true
+version.workspace = true
+
+[dependencies]
+solana-hash = { workspace = true }
+solana-sha256-hasher = { workspace = true }

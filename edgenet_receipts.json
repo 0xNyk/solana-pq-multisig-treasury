@@ -1,0 +1,162 @@
+{
+  "cluster": "https://edgenet.solana.com",
+  "deploy": {
+    "compute_units_consumed": 2670,
+    "explorer_url": "https://explorer.solana.com/tx/2PfVDaeUdzc9oiPbJmfRLE1eFUM6kSEVmD1NRhhfmYpyYxxMSbvJBLhTotKSuiem45FzZU1PvGGk5YNZSXQnouQg?cluster=custom&customUrl=https%3A%2F%2Fedgenet.solana.com",
+    "fee_lamports": 10000,
+    "instruction": "DeployProgram",
+    "signature": "2PfVDaeUdzc9oiPbJmfRLE1eFUM6kSEVmD1NRhhfmYpyYxxMSbvJBLhTotKSuiem45FzZU1PvGGk5YNZSXQnouQg",
+    "slot": 1699620,
+    "status": "confirmed"
+  },
+  "elf_bytes": 32048,
+  "elf_sha256": "aca52aebc631794db0c462b114b7a4af599dff091ab4a031fdd1cc4b5c8eeb4f",
+  "flow_2of3_atomic_txv2": {
+    "approve_atomic_txv2": {
+      "compute_units_consumed": 73882,
+      "explorer_url": "https://explorer.solana.com/tx/3e1eac12e8ede196ee57e8474580d0ef77d889265633706696e29254573eca22?cluster=custom&customUrl=https%3A%2F%2Fedgenet.solana.com",
+      "fee_lamports": 5000,
+      "instruction": "ApproveProposal (atomic 2-of-3, single TransactionV2)",
+      "signature": "3e1eac12e8ede196ee57e8474580d0ef77d889265633706696e29254573eca22",
+      "slot": 1700401,
+      "status": "confirmed",
+      "wire_bytes": 1568
+    },
+    "create_proposal": {
+      "compute_units_consumed": 3524,
+      "explorer_url": "https://explorer.solana.com/tx/XpZzr5T5Aw81gHB6G18EkFwSSCYSLB6CDd9yo1a4axovq3UtpWv7MiK3X8pN4d3uNoTXCCsVixL1yUiX5HAh4pf?cluster=custom&customUrl=https%3A%2F%2Fedgenet.solana.com",
+      "fee_lamports": 5000,
+      "instruction": "CreateProposal (2-of-3, 2M lamports)",
+      "signature": "XpZzr5T5Aw81gHB6G18EkFwSSCYSLB6CDd9yo1a4axovq3UtpWv7MiK3X8pN4d3uNoTXCCsVixL1yUiX5HAh4pf",
+      "slot": 1700390,
+      "status": "confirmed",
+      "wire_bytes": 350
+    },
+    "execute": {
+      "compute_units_consumed": 1001,
+      "explorer_url": "https://explorer.solana.com/tx/5XLXbZ6Um8gDJKbYVHcxjbdASn86tHPA5LiLV6D6i6NrqPWDpmbi6C4NidFoSSsSY6MpKkdNvwCy2fEkUsdhPE4?cluster=custom&customUrl=https%3A%2F%2Fedgenet.solana.com",
+      "fee_lamports": 5000,
+      "instruction": "ExecuteProposal (2-of-3, post-timelock)",
+      "signature": "5XLXbZ6Um8gDJKbYVHcxjbdASn86tHPA5LiLV6D6i6NrqPWDpmbi6C4NidFoSSsSY6MpKkdNvwCy2fEkUsdhPE4",
+      "slot": 1700416,
+      "status": "confirmed",
+      "wire_bytes": 270
+    },
+    "init": {
+      "compute_units_consumed": 6175,
+      "explorer_url": "https://explorer.solana.com/tx/2zK6Nx6yNNZe39Ph9A2Mwx5kY8ahAUv1MKNu3Tph8ZZh1mkUNxFFV15chdxzJjPMLNJiBPJWEiAgCJG78ejSLCcC?cluster=custom&customUrl=https%3A%2F%2Fedgenet.solana.com",
+      "fee_lamports": 5000,
+      "instruction": "InitializeTreasury (2-of-3, 5M lamports funded, timelock=5 slots)",
+      "signature": "2zK6Nx6yNNZe39Ph9A2Mwx5kY8ahAUv1MKNu3Tph8ZZh1mkUNxFFV15chdxzJjPMLNJiBPJWEiAgCJG78ejSLCcC",
+      "slot": 1700380,
+      "status": "confirmed",
+      "wire_bytes": 424
+    }
+  },
+  "flow_3of5_atomic_txv2": {
+    "approve_atomic_txv2": {
+      "compute_units_consumed": 179533,
+      "explorer_url": "https://explorer.solana.com/tx/55f1c32a987690a5440f60988c3112a5e7b4d974591db3f2b475505007d8d5fd?cluster=custom&customUrl=https%3A%2F%2Fedgenet.solana.com",
+      "fee_lamports": 5000,
+      "instruction": "ApproveProposal (atomic 3-of-5, single TransactionV2)",
+      "signature": "55f1c32a987690a5440f60988c3112a5e7b4d974591db3f2b475505007d8d5fd",
+      "slot": 1700450,
+      "status": "confirmed",
+      "wire_bytes": 2226
+    },
+    "create_proposal": {
+      "compute_units_consumed": 6524,
+      "explorer_url": "https://explorer.solana.com/tx/pZTVUAvwhVPaf1gMiUaX3pimzVbioQrYMJ2Vpmt5DDytvMh5UunSW4vw3Zu7xCijAps32TFdqpkDsKoHJ3cdTA7?cluster=custom&customUrl=https%3A%2F%2Fedgenet.solana.com",
+      "fee_lamports": 5000,
+      "instruction": "CreateProposal (3-of-5 atomic, 1M lamports)",
+      "signature": "pZTVUAvwhVPaf1gMiUaX3pimzVbioQrYMJ2Vpmt5DDytvMh5UunSW4vw3Zu7xCijAps32TFdqpkDsKoHJ3cdTA7",
+      "slot": 1700440,
+      "status": "confirmed",
+      "wire_bytes": 350
+    },
+    "execute": {
+      "compute_units_consumed": 1001,
+      "explorer_url": "https://explorer.solana.com/tx/2CojvfzX2p3e8vKXNTy8z1p1ajPwtMfmCaWQJbmheAnPGeXLkKf7ivMgXgGALeDRMjzaHebZ7K7AuCW6GsGuup3v?cluster=custom&customUrl=https%3A%2F%2Fedgenet.solana.com",
+      "fee_lamports": 5000,
+      "instruction": "ExecuteProposal (3-of-5 atomic, post-timelock)",
+      "signature": "2CojvfzX2p3e8vKXNTy8z1p1ajPwtMfmCaWQJbmheAnPGeXLkKf7ivMgXgGALeDRMjzaHebZ7K7AuCW6GsGuup3v",
+      "slot": 1700463,
+      "status": "confirmed",
+      "wire_bytes": 270
+    },
+    "init": {
+      "compute_units_consumed": 3178,
+      "explorer_url": "https://explorer.solana.com/tx/R7kHdhLzLw7wb92afAQFuccqriJJ2LUTJbk1evGsdrACQcZhaeiveLnbxdRTFCyTSXpCWy8U4VrKx1ucC2GKWne?cluster=custom&customUrl=https%3A%2F%2Fedgenet.solana.com",
+      "fee_lamports": 5000,
+      "instruction": "InitializeTreasury (3-of-5, 5M lamports funded, timelock=5 slots)",
+      "signature": "R7kHdhLzLw7wb92afAQFuccqriJJ2LUTJbk1evGsdrACQcZhaeiveLnbxdRTFCyTSXpCWy8U4VrKx1ucC2GKWne",
+      "slot": 1700429,
+      "status": "confirmed",
+      "wire_bytes": 424
+    }
+  },
+  "flow_3of5_legacy_multitx": {
+    "approve_legacy_txs": [
+      {
+        "compute_units_consumed": 55473,
+        "explorer_url": "https://explorer.solana.com/tx/36hs34Lxg2WYSs7cfYneBZAVMrpy3KMN4Cr9Eh1J7UyHjXdZjdHpEuy6EyG3FxeJHPFm4EhuHQnn2rzfwdnC7ysP?cluster=custom&customUrl=https%3A%2F%2Fedgenet.solana.com",
+        "fee_lamports": 5000,
+        "instruction": "ApproveProposal (legacy 1-sig 1/3, member 1)",
+        "signature": "36hs34Lxg2WYSs7cfYneBZAVMrpy3KMN4Cr9Eh1J7UyHjXdZjdHpEuy6EyG3FxeJHPFm4EhuHQnn2rzfwdnC7ysP",
+        "slot": 1700616,
+        "status": "confirmed",
+        "wire_bytes": 897
+      },
+      {
+        "compute_units_consumed": 55473,
+        "explorer_url": "https://explorer.solana.com/tx/4YBj2JvJ3zxer7yrhbdUxyM6tqVzz5FXfoDG3S38MqgTtJHe28CuYDXSUP1iVT7ZJTSw5aAWTgoGEuYxBZ7S3hX1?cluster=custom&customUrl=https%3A%2F%2Fedgenet.solana.com",
+        "fee_lamports": 5000,
+        "instruction": "ApproveProposal (legacy 1-sig 2/3, member 3)",
+        "signature": "4YBj2JvJ3zxer7yrhbdUxyM6tqVzz5FXfoDG3S38MqgTtJHe28CuYDXSUP1iVT7ZJTSw5aAWTgoGEuYxBZ7S3hX1",
+        "slot": 1700671,
+        "status": "confirmed",
+        "wire_bytes": 897
+      },
+      {
+        "compute_units_consumed": 55475,
+        "explorer_url": "https://explorer.solana.com/tx/3jADX2QP6EYXYsRswkgWN4jdZ6tQ411uesNwKBffLNAVYh6XbuzbAHVyKfPqDhkCnimHrAW7hzCyJWjBwjpHj6br?cluster=custom&customUrl=https%3A%2F%2Fedgenet.solana.com",
+        "fee_lamports": 5000,
+        "instruction": "ApproveProposal (legacy 1-sig 3/3, member 4)",
+        "signature": "3jADX2QP6EYXYsRswkgWN4jdZ6tQ411uesNwKBffLNAVYh6XbuzbAHVyKfPqDhkCnimHrAW7hzCyJWjBwjpHj6br",
+        "slot": 1700679,
+        "status": "confirmed",
+        "wire_bytes": 897
+      }
+    ],
+    "create_proposal": {
+      "compute_units_consumed": 3524,
+      "explorer_url": "https://explorer.solana.com/tx/5QPicYvrXpKLLNBCGSwZCdkhJH5fkCjVcCzi6cnpCEUVFhcY3XUviMKfzWdgmrttKPHA5vy8YrhBAMZ28QtSR8tM?cluster=custom&customUrl=https%3A%2F%2Fedgenet.solana.com",
+      "fee_lamports": 5000,
+      "instruction": "CreateProposal (3-of-5 legacy multi-tx, 1M lamports)",
+      "signature": "5QPicYvrXpKLLNBCGSwZCdkhJH5fkCjVcCzi6cnpCEUVFhcY3XUviMKfzWdgmrttKPHA5vy8YrhBAMZ28QtSR8tM",
+      "slot": 1700474,
+      "status": "confirmed",
+      "wire_bytes": 350
+    },
+    "execute": {
+      "compute_units_consumed": 1001,
+      "explorer_url": "https://explorer.solana.com/tx/2dVXyL1jURJKf5AyXYgmG23k9MnYW8inoKVftuCHHWnhjkdecDQFyEcuoWpwMB5Cns1jgG4KYBE7kfkVQ9szeGuJ?cluster=custom&customUrl=https%3A%2F%2Fedgenet.solana.com",
+      "fee_lamports": 5000,
+      "instruction": "ExecuteProposal (3-of-5 legacy multi-tx, post-timelock)",
+      "signature": "2dVXyL1jURJKf5AyXYgmG23k9MnYW8inoKVftuCHHWnhjkdecDQFyEcuoWpwMB5Cns1jgG4KYBE7kfkVQ9szeGuJ",
+      "slot": 1700737,
+      "status": "confirmed",
+      "wire_bytes": 270
+    }
+  },
+  "payer": "CZEPaRYLC7ev1EWL81qbCeQYh3rBb4WD37UzQtCVkHfP",
+  "payer_balance_after_lamports": 1297212720,
+  "payer_balance_before_lamports": 1317717720,
+  "program_explorer_url": "https://explorer.solana.com/address/BqtcDdRuXQ9cGxqEZL9YTSwMXLqRELHostV7rvbnf8y5?cluster=custom&customUrl=https%3A%2F%2Fedgenet.solana.com",
+  "program_id": "BqtcDdRuXQ9cGxqEZL9YTSwMXLqRELHostV7rvbnf8y5",
+  "recipient": "BWk46Fh9dvSNo2ghDUYUGpSwde2K6NGV7tcAanDwmErQ",
+  "recipient_final_lamports": 4000000,
+  "slot_ms": 200,
+  "treasury_2of3_pda": "74mY4m7tGnsEPCW5NuCtkbsXqoQMY7E93XRDdrFykcYD",
+  "treasury_3of5_pda": "EjRu1jepp1bccuf3pX4ohwKWRk6VyfQQXLvkaHcx2vAU"
+}

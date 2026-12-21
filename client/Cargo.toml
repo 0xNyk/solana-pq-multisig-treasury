@@ -1,0 +1,18 @@
+[package]
+name = "solana-pq-multisig-treasury-client"
+edition.workspace = true
+license.workspace = true
+version.workspace = true
+
+[dependencies]
+base64 = "0.22"
+serde_json = { workspace = true }
+solana-address = { workspace = true, features = ["curve25519"] }
+solana-hash = { workspace = true }
+solana-instruction = { workspace = true }
+solana-keypair = "3"
+solana-message = "3"
+solana-pq-multisig-treasury-interface = { path = "../interface" }
+solana-signer = "3"
+solana-system-interface = { workspace = true }
+solana-transaction = { version = "3", features = ["bincode"] }

@@ -1,0 +1,7 @@
+operation,quorum,sigs_in_tx,compute_units,ix_bytes,legacy_wire_bytes,fits_legacy_1232b
+InitializeTreasury,2-of-3,0,3175,187,424,true
+CreateProposal,2-of-3,0,3524,81,350,true
+ApproveProposal (atomic 2-of-3),2-of-3,2,99560,1318,1555,false
+ExecuteProposal,2-of-3,0,1001,1,270,true
+ApproveProposal (atomic 3-of-5),3-of-5,3,164143,1976,2213,false
+ApproveProposal (legacy 1-sig),3-of-5,1,55480,660,897,true

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    width: 1200px; height: 675px;
+    background: radial-gradient(circle at 12% 10%, #152238 0%, #0b101b 55%, #070a12 100%);
+    color: #e6edf3;
+    font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+    padding: 36px 44px;
+    display: flex; flex-direction: column; justify-content: space-between;
+    overflow: hidden;
+  }
+  .top { display: flex; justify-content: space-between; align-items: flex-start; }
+  .badge-row { display: flex; gap: 10px; align-items: center; margin-bottom: 10px; }
+  .badge {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+    padding: 5px 11px; border-radius: 999px;
+    background: rgba(56, 189, 248, 0.14); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.35);
+  }
+  .badge.green {
+    background: rgba(34, 197, 94, 0.14); color: #4ade80; border-color: rgba(34, 197, 94, 0.35);
+  }
+  .badge.purple {
+    background: rgba(168, 85, 247, 0.14); color: #c084fc; border-color: rgba(168, 85, 247, 0.35);
+  }
+  h1 { font-size: 36px; font-weight: 800; letter-spacing: -0.02em; color: #f8fafc; line-height: 1.1; }
+  .sub { font-size: 15px; color: #94a3b8; margin-top: 8px; }
+  .prog-box {
+    text-align: right; background: rgba(15, 23, 42, 0.72);
+    border: 1px solid rgba(148, 163, 184, 0.2); border-radius: 12px; padding: 12px 16px;
+  }
+  .prog-label { font-size: 11px; color: #64748b; text-transform: uppercase; letter-spacing: 0.08em; }
+  .prog-id { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; color: #38bdf8; margin-top: 3px; }
+  .prog-meta { font-size: 12px; color: #94a3b8; margin-top: 4px; }
+
+  .metrics { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 18px; }
+  .card {
+    background: rgba(15, 23, 42, 0.78);
+    border: 1px solid rgba(148, 163, 184, 0.18);
+    border-radius: 14px; padding: 18px 20px;
+  }
+  .card.hi { border-color: rgba(56, 189, 248, 0.45); background: rgba(14, 30, 52, 0.85); }
+  .card.gr { border-color: rgba(74, 222, 128, 0.4); }
+  .k { font-size: 12px; text-transform: uppercase; letter-spacing: 0.07em; color: #94a3b8; font-weight: 600; }
+  .v { font-size: 30px; font-weight: 800; color: #f8fafc; margin-top: 6px; letter-spacing: -0.02em; }
+  .v.cyan { color: #38bdf8; }
+  .v.green { color: #4ade80; }
+  .v.purple { color: #c084fc; }
+  .d { font-size: 12.5px; color: #94a3b8; margin-top: 5px; }
+
+  .table-wrap {
+    margin-top: 18px;
+    background: rgba(15, 23, 42, 0.76);
+    border: 1px solid rgba(148, 163, 184, 0.18);
+    border-radius: 14px; overflow: hidden;
+  }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th {
+    text-align: left; padding: 11px 16px;
+    background: rgba(30, 41, 59, 0.75);
+    color: #94a3b8; font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.07em;
+  }
+  td { padding: 11px 16px; border-top: 1px solid rgba(148, 163, 184, 0.12); color: #e2e8f0; }
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; }
+  .pill {
+    display: inline-block; padding: 3px 9px; border-radius: 999px; font-size: 11.5px; font-weight: 700;
+  }
+  .pill.v2 { background: rgba(56, 189, 248, 0.16); color: #38bdf8; }
+  .pill.leg { background: rgba(74, 222, 128, 0.16); color: #4ade80; }
+  .pill.exec { background: rgba(168, 85, 247, 0.16); color: #c084fc; }
+
+  .footer {
+    display: flex; justify-content: space-between; align-items: center;
+    margin-top: 14px; padding-top: 12px;
+    border-top: 1px solid rgba(148, 163, 184, 0.16);
+    font-size: 13px; color: #94a3b8;
+  }
+  .footer strong { color: #f1f5f9; }
+</style>
+</head>
+<body>
+  <div class="top">
+    <div>
+      <div class="badge-row">
+        <span class="badge green">5/5 PQC-NATIVE</span>
+        <span class="badge">LIVE ON SOLANA EDGENET</span>
+        <span class="badge purple">LEAN 4.36.0 PROVED (12/12)</span>
+      </div>
+      <h1>Solana PQ Multisig Treasury</h1>
+      <div class="sub">Pinocchio no_std sBPF v3 | Tweaked SHA-256 WOTS+ (n=16, w=16) + Height-3 Merkle OTS | 200 ms slots</div>
+    </div>
+    <div class="prog-box">
+      <div class="prog-label">Edgenet Program ID</div>
+      <div class="prog-id">BqtcDdRu...rvbnf8y5</div>
+      <div class="prog-meta">32,048 B (31.3 KiB) sBPF v3 | Slot 1,699,620</div>
+    </div>
+  </div>
+
+  <div class="metrics">
+    <div class="card hi">
+      <div class="k">2-of-3 Atomic TxV2</div>
+      <div class="v cyan">73,882 CU</div>
+      <div class="d">1,568 B wire | 1 TransactionV2</div>
+    </div>
+    <div class="card hi">
+      <div class="k">3-of-5 Atomic TxV2</div>
+      <div class="v cyan">179,533 CU</div>
+      <div class="d">2,226 B wire | 1 TransactionV2</div>
+    </div>
+    <div class="card gr">
+      <div class="k">Legacy 1-Sig Path</div>
+      <div class="v green">55,473 CU</div>
+      <div class="d">897 B wire (&lt; 1,232 B cap)</div>
+    </div>
+    <div class="card">
+      <div class="k">ExecuteProposal</div>
+      <div class="v purple">1,001 CU</div>
+      <div class="d">Timelock + Rent-Safe Payout</div>
+    </div>
+  </div>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Live Edgenet Flow</th>
+          <th>Tx Type</th>
+          <th>WOTS+ Sigs</th>
+          <th>Wire Size</th>
+          <th>Live CU</th>
+          <th>Confirmed Slot</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>2-of-3 Atomic Quorum Approval</strong></td>
+          <td><span class="pill v2">TransactionV2</span></td>
+          <td class="mono">2 / tx</td>
+          <td class="mono">1,568 B</td>
+          <td class="mono">73,882 CU</td>
+          <td class="mono">1,700,401</td>
+        </tr>
+        <tr>
+          <td><strong>3-of-5 Atomic Quorum Approval</strong></td>
+          <td><span class="pill v2">TransactionV2</span></td>
+          <td class="mono">3 / tx</td>
+          <td class="mono">2,226 B</td>
+          <td class="mono">179,533 CU</td>
+          <td class="mono">1,700,450</td>
+        </tr>
+        <tr>
+          <td><strong>3-of-5 Legacy Sequential (3 txs)</strong></td>
+          <td><span class="pill leg">Legacy MTU</span></td>
+          <td class="mono">1 / tx x3</td>
+          <td class="mono">897 B each</td>
+          <td class="mono">55,473 CU/tx</td>
+          <td class="mono">1,700,616..679</td>
+        </tr>
+        <tr>
+          <td><strong>Post-Timelock ExecuteProposal</strong></td>
+          <td><span class="pill exec">Legacy</span></td>
+          <td class="mono">0 (verified)</td>
+          <td class="mono">270 B</td>
+          <td class="mono">1,001 CU</td>
+          <td class="mono">1,700,416 / 463 / 737</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="footer">
+    <div><strong>Zero Ed25519 / secp256k1 precompiles</strong> | Stock sol_sha256 only | 5/5 Mollusk-SVM suites + 12 Lean 4 invariants (0 sorry)</div>
+    <div><strong>@nykdotdev</strong> | pq.vardek.xyz</div>
+  </div>
+</body>
+</html>
