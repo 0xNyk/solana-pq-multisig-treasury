@@ -294,12 +294,13 @@ fn run_txv2_script(
     spec_path: &str,
     receipt_out_path: &str,
 ) -> Value {
+    // Resolved from this crate so the client runs from any checkout location.
+    let script_path = std::path::Path::new(env!("CARGO_MANIFEST_DIR"))
+        .join("../scripts/send_txv2.ts")
+        .to_string_lossy()
+        .into_owned();
     let status = Command::new("node")
-        .args([
-            "--experimental-strip-types",
-            "/workspace/solana-pq-multisig-treasury/scripts/send_txv2.ts",
-        ])
-        .env("NODE_PATH", "/workspace/edgenet-probes/node_modules")
+        .args(["--experimental-strip-types", script_path.as_str()])
         .env("EDGENET_PAYER_KEYPAIR", payer_path)
         .env("TXV2_SPEC_PATH", spec_path)
         .env("TXV2_RECEIPT_OUT", receipt_out_path)
@@ -311,12 +312,16 @@ fn run_txv2_script(
 
 fn main() {
     let rpc_url = env::var("EDGENET_RPC_URL").unwrap_or_else(|_| DEFAULT_RPC_URL.to_string());
-    let payer_path = env::var("EDGENET_PAYER_KEYPAIR")
-        .unwrap_or_else(|_| "/workspace/falcon512-edgenet-bench/keys/edgenet_payer.json".to_string());
+    let payer_path = env::var("EDGENET_PAYER_KEYPAIR").expect("Set EDGENET_PAYER_KEYPAIR env var");
     let pid_str = env::var("PROGRAM_ID").unwrap_or_else(|_| DEFAULT_PROGRAM_ID.to_string());
     let deploy_sig = env::var("DEPLOY_SIG").unwrap_or_else(|_| DEFAULT_DEPLOY_SIG.to_string());
     let receipts_path = env::var("EDGENET_RECEIPTS_OUT")
-        .unwrap_or_else(|_| "/workspace/solana-pq-multisig-treasury/edgenet_receipts.json".to_string());
+        .unwrap_or_else(|_| {
+            std::path::Path::new(env!("CARGO_MANIFEST_DIR"))
+                .join("../edgenet_receipts.json")
+                .to_string_lossy()
+                .into_owned()
+        });
 
     let raw_key: Vec<u8> = serde_json::from_str(&fs::read_to_string(&payer_path).unwrap()).unwrap();
     let payer = Keypair::try_from(raw_key.as_slice()).expect("valid payer keypair");

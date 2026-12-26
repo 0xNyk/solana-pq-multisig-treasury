@@ -1,7 +1,9 @@
 // Live Edgenet TransactionV2 runner for atomic M-of-N ApproveProposal.
 // Reads payer keypair path from EDGENET_PAYER_KEYPAIR (never committed in repo).
 import { createRequire } from "node:module";
-const require = createRequire(process.env.SOLANA_WEB3_RESOLVE_FROM || "/workspace/edgenet-probes/package.json");
+// Resolve @solana/web3.js from this script's directory (or the repository root) by default.
+// Set SOLANA_WEB3_RESOLVE_FROM to a package.json path to resolve it from another install.
+const require = createRequire(process.env.SOLANA_WEB3_RESOLVE_FROM || import.meta.url);
 const { Keypair, PublicKey, TransactionInstruction, TransactionV2 } = require("@solana/web3.js");
 import * as fs from "node:fs";
 
